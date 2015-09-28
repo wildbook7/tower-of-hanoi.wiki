@@ -2,7 +2,7 @@ Welcome to the tower-of-hanoi wiki!
 
 ***
 実行環境
-* [Heroku](tower-of-hanoi.herokuapp.com)
+* [Heroku](http://tower-of-hanoi.herokuapp.com/)
 
 開発環境
 * Play framework 2.1.5
