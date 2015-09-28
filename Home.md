@@ -1,7 +1,13 @@
 Welcome to the tower-of-hanoi wiki!
 
 ***
+実行環境
+* [Heroku](tower-of-hanoi.herokuapp.com)
+
 開発環境
 * Play framework 2.1.5
 * Java 1.7 (『system.properties』は、Herokuへのデプロイ用)
 * Scala 2.10
+
+参考
+* [Javaの常識を変えるPlay framework入門](http://www.atmarkit.co.jp/fjava/index/index_play.html)
