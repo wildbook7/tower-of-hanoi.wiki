@@ -11,3 +11,4 @@ Welcome to the tower-of-hanoi wiki!
 
 参考
 * [Javaの常識を変えるPlay framework入門](http://www.atmarkit.co.jp/fjava/index/index_play.html)
+* [jQuery UI逆引きリファレンス](http://www.buildinsider.net/web/jqueryuiref)
