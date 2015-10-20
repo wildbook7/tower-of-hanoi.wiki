@@ -10,6 +10,7 @@ Welcome to the tower-of-hanoi wiki!
 * Scala 2.10
 
 参考
+* [Play Frameworkサンプルアプリ](https://www.playframework.com/documentation/ja/2.1.x/Samples)
 * [Javaの常識を変えるPlay framework入門](http://www.atmarkit.co.jp/fjava/index/index_play.html)
 * [jQueryの日本語リファレンス](http://js.studio-kingdom.com/jquery)
 * [jQuery UI逆引きリファレンス](http://www.buildinsider.net/web/jqueryuiref)
