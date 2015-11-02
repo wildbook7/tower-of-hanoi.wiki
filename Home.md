@@ -13,6 +13,8 @@ Welcome to the tower-of-hanoi wiki!
 * [Play Frameworkサンプルアプリ](https://www.playframework.com/documentation/ja/2.1.x/Samples)
 * [Javaの常識を変えるPlay framework入門](http://www.atmarkit.co.jp/fjava/index/index_play.html)
 * [jQueryの日本語リファレンス](http://js.studio-kingdom.com/jquery)
+* [jQuery入門講座](http://www.jquerystudy.info/index.html)
+* [jQuery逆引きリファレンス](http://www.buildinsider.net/web/jqueryref)
 * [jQuery UI逆引きリファレンス](http://www.buildinsider.net/web/jqueryuiref)
 * [Git操作の基礎](http://codezine.jp/article/detail/7117)
 * [Java EE 6/Tomcat 7/Gitに対応したEclipse 3.6](http://www.atmarkit.co.jp/ait/articles/1006/25/news092.html)
